@@ -1,0 +1,9 @@
+# Base requirements (plotting / export / comparison)
+#
+# Pinned to versions detected on the current machine for easier reproducibility.
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+pyarrow==16.1.0
+
+

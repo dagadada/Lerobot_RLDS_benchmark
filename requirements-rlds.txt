@@ -1,0 +1,8 @@
+# RLDS / TFDS path requirements
+#
+# TensorFlow wheels and the correct package name can vary by platform (CPU/GPU).
+# If you need `tensorflow-cpu` or a specific version, please adjust accordingly.
+tensorflow>=2.16
+tensorflow-datasets>=4.9
+
+

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# Editor / IDE
+.cursor/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs / outputs
+*.log
+*.out
+*.err
+load_log.txt
+
+# Data / caches / artifacts (too large for GitHub)
+exports/
+
+
